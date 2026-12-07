@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "export_timestamp": "2026-12-06T20:09:58.175977Z",
-        "active_projects": 9
+        "export_timestamp": "2026-12-07T07:19:40.237347Z",
+        "active_projects": 10
     },
     "telemetry": {
         "macropad": {
@@ -102,6 +102,17 @@
             "last_updated": "10/27/2026",
             "metric_label": "Compute",
             "metric_value": "2h"
+        },
+        "game_making": {
+            "status_badge": "PLANNING",
+            "severity": "neutral",
+            "current_phase": "Software Projects",
+            "active_task": "No tasks planned",
+            "tasks_completed": 0,
+            "tasks_total": 0,
+            "last_updated": "12/07/2026",
+            "metric_label": "Compute",
+            "metric_value": "0h"
         }
     }
 }
