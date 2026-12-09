@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "export_timestamp": "2026-12-08T23:22:10.694480Z",
+        "export_timestamp": "2026-12-09T10:39:12.163277Z",
         "active_projects": 10
     },
     "telemetry": {
@@ -110,7 +110,7 @@
             "active_task": "No tasks planned",
             "tasks_completed": 0,
             "tasks_total": 0,
-            "last_updated": "12/08/2026",
+            "last_updated": "12/09/2026",
             "metric_label": "Compute",
             "metric_value": "0h"
         }
