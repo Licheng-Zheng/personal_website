@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "export_timestamp": "2026-12-21T04:52:50.298191Z",
+        "export_timestamp": "2026-12-21T20:56:28.731732Z",
         "active_projects": 11
     },
     "telemetry": {
@@ -75,11 +75,11 @@
             "severity": "warning",
             "current_phase": "Hardware Projects",
             "active_task": "Soldering",
-            "tasks_completed": 8,
+            "tasks_completed": 10,
             "tasks_total": 16,
-            "last_updated": "10/25/2026",
+            "last_updated": "12/21/2026",
             "metric_label": "Compute",
-            "metric_value": "10.5h"
+            "metric_value": "13.5h"
         },
         "simcsoc": {
             "status_badge": "IN PROGRESS",
@@ -110,7 +110,7 @@
             "active_task": "Create the is detected thing",
             "tasks_completed": 0,
             "tasks_total": 11,
-            "last_updated": "12/20/2026",
+            "last_updated": "12/21/2026",
             "metric_label": "Compute",
             "metric_value": "0h"
         },
@@ -118,12 +118,12 @@
             "status_badge": "IN PROGRESS",
             "severity": "warning",
             "current_phase": "Software Projects",
-            "active_task": "Sign up for the competition and submit the verification items",
-            "tasks_completed": 0,
-            "tasks_total": 12,
-            "last_updated": "12/20/2026",
+            "active_task": "Write out the planned pipeline in Obsidian",
+            "tasks_completed": 3,
+            "tasks_total": 14,
+            "last_updated": "12/21/2026",
             "metric_label": "Compute",
-            "metric_value": "0h"
+            "metric_value": "3h"
         }
     }
 }
