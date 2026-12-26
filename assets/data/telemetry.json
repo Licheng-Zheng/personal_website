@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "export_timestamp": "2026-12-25T18:32:47.594419Z",
+        "export_timestamp": "2026-12-26T05:18:40.630052Z",
         "active_projects": 11
     },
     "telemetry": {
@@ -110,7 +110,7 @@
             "active_task": "Create the is detected thing",
             "tasks_completed": 0,
             "tasks_total": 11,
-            "last_updated": "12/25/2026",
+            "last_updated": "12/26/2026",
             "metric_label": "Compute",
             "metric_value": "0h"
         },
@@ -118,12 +118,12 @@
             "status_badge": "IN PROGRESS",
             "severity": "warning",
             "current_phase": "Software Projects",
-            "active_task": "Create the rough pipeline, with interchangeable pieces ",
-            "tasks_completed": 4,
-            "tasks_total": 14,
+            "active_task": "Search for new additions based on findings from the training runs ",
+            "tasks_completed": 9,
+            "tasks_total": 19,
             "last_updated": "01/15/2027",
             "metric_label": "Compute",
-            "metric_value": "4.5h"
+            "metric_value": "19.5h"
         }
     }
 }
