@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "export_timestamp": "2026-12-26T17:31:36.570649Z",
+        "export_timestamp": "2026-12-27T05:04:46.729504Z",
         "active_projects": 11
     },
     "telemetry": {
@@ -54,7 +54,7 @@
             "current_phase": "Software Projects",
             "active_task": "Research ML lossy compression methods ",
             "tasks_completed": 8,
-            "tasks_total": 11,
+            "tasks_total": 12,
             "last_updated": "12/20/2026",
             "metric_label": "Compute",
             "metric_value": "8.5h"
@@ -108,22 +108,22 @@
             "severity": "warning",
             "current_phase": "Software Projects",
             "active_task": "Create the is detected thing",
-            "tasks_completed": 0,
+            "tasks_completed": 1,
             "tasks_total": 11,
             "last_updated": "12/26/2026",
             "metric_label": "Compute",
-            "metric_value": "0h"
+            "metric_value": "1h"
         },
         "ntl": {
             "status_badge": "IN PROGRESS",
             "severity": "warning",
             "current_phase": "Software Projects",
-            "active_task": "Search for new additions based on findings from the training runs ",
-            "tasks_completed": 9,
-            "tasks_total": 24,
+            "active_task": "Implement and Try Out Again with Combinations",
+            "tasks_completed": 17,
+            "tasks_total": 25,
             "last_updated": "01/15/2027",
             "metric_label": "Compute",
-            "metric_value": "19.5h"
+            "metric_value": "33h"
         }
     }
 }
